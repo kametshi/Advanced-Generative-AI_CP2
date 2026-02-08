@@ -5,27 +5,27 @@
 ## Original works (iconic media)
 
 ### Book — "The Iliad" by Homer
-![Book Original](output/images/originals/book/book.jpg)
+![Book Original](book.jpg)
 
 ### Audio — Rammstein — "Mutter" (CD)
-![Audio Original](output/images/originals/audio/audio.jpg)
+![Audio Original](audio.jpg)
 
 ### Video — "Interstellar" (DVD)
-![Video Original](output/images/originals/video/video.jpg)
+![Video Original](video.jpg)
 
 ## AI-generated alternative variations (3)
 
 ### Book (AI)
 **Idea:** Cinematic epic interpretation (SDXL).
-![Book AI](output/images/generated/book/book_ai.png)
+![Book AI](book_ai.png)
 
 ### Audio (AI)
 **Idea:** The industrial abstract version (SDXL).
-![Audio AI](output/images/generated/audio/audio_ai.png)
+![Audio AI](audio_ai.png)
 
 ### Video (AI)
 **Idea:** Poster style for DVD/VHS (SDXL).
-![Video AI](output/images/generated/video/video_ai.png)
+![Video AI](video_ai.png)
 
 ## Workflow
 
