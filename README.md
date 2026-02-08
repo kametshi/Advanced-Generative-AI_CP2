@@ -38,7 +38,7 @@
 ### Model
 - **Name:** Juggernaut XL v10
 - **Version:** SDXL-based
-- **Link:** https://huggingface.co/RunDiffusion/Juggernaut-XL-v10
+- **Link:** https://huggingface.co/RunDiffusion/Juggernaut-X-v10/tree/main
 
 ### Technical generation details
 - **Resolution:** 1024x1024
